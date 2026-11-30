@@ -9,7 +9,7 @@ Smart Python CLI tool that fetches plain or time-synced (LRC) lyrics from the fr
 Most lyrics taggers assume your music library already has spotless `Artist` / `Title` metadata. Real download folders rarely do. `messy-lyrics-embedder` handles messy libraries cleanly and safely:
 
 - **Cleans dirty filenames & tags automatically:**
-  - Website watermarks (`(hitmos.fm)`, `(www.lightaudio.ru)`, `(SkySound.cc)`, `[muzmo.ru]`, etc.) and bitrate tags (`(256 kbps)`).
+  - Website watermarks (`(hitmos.fm)`) and bitrate tags (`(256 kbps)`).
   - Trailing VK / download numeric IDs (`Artist_-_Track_80612691.mp3`) and duplicate copy suffixes (`(1)`).
   - URL-encoded names (`MGMT%20%e2%80%94%20Little%20Dark%20Age.mp3`).
   - Fancy Unicode math/bold fonts (`𝐓𝐘𝐋𝐄𝐑, 𝐓𝐇𝐄 𝐂𝐑𝐄𝐀𝐓𝐎𝐑 - 𝐍𝐄𝐖 𝐌𝐀𝐆𝐈𝐂 𝐖𝐀𝐍𝐃`).
