@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "messy-lyrics-embedder"
+version = "1.0.0"
+description = "Smart CLI tool for fetching and embedding plain or synced LRC lyrics from LRCLIB into messy local music libraries."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Slavanosik"}
+]
+dependencies = [
+    "mutagen>=1.47.0",
+    "requests>=2.31.0",
+]
+
+[project.scripts]
+messy-lyrics-embedder = "embed_lyrics:main"
+
+[tool.setuptools]
+py-modules = ["embed_lyrics"]

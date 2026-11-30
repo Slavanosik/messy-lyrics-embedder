@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+.pytest_cache/
+
+# Runtime logs, reports, and audio files
+progress.json
+report.json
+lyrics_progress.json
+lyrics_report.json
+*.mp3
+*.flac
+*.ogg
+*.m4a
+*.wav
