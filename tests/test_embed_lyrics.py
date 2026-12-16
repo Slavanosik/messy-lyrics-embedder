@@ -165,5 +165,55 @@ class TestScoringAndSyncedSelection(unittest.TestCase):
             self.assertFalse(loaded["song.ogg"]["synced"])
 
 
+class TestAndroidBridge(unittest.TestCase):
+    def test_embedded_copy_is_identical_to_root(self):
+        repo_root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+        root_py = os.path.join(repo_root, "embed_lyrics.py")
+        android_py = os.path.join(repo_root, "android", "app", "src", "main", "python", "embed_lyrics.py")
+        if os.path.exists(android_py):
+            with open(root_py, "rb") as f1, open(android_py, "rb") as f2:
+                self.assertEqual(f1.read(), f2.read())
+
+    def test_discover_process_and_progress_cache(self):
+        import sys
+        repo_root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+        android_py_dir = os.path.join(repo_root, "android", "app", "src", "main", "python")
+        if android_py_dir not in sys.path:
+            sys.path.insert(0, android_py_dir)
+        import android_bridge as ab
+
+        with tempfile.TemporaryDirectory() as tmp:
+            song_path = os.path.join(tmp, "Artist - Song.mp3")
+            with open(song_path, "wb") as fp:
+                fp.write(b"not-a-real-mp3")
+            prog_path = os.path.join(tmp, "progress.json")
+
+            ab.clear_progress(prog_path)
+            disc = json.loads(ab.discover_and_filter(tmp, recursive=True, progress_path=prog_path))
+            self.assertEqual(disc["total_files"], 1)
+            self.assertEqual(disc["cached_count"], 0)
+            self.assertEqual(disc["pending"], ["Artist - Song.mp3"])
+
+            res = json.loads(
+                ab.process_one_file(
+                    tmp,
+                    "Artist - Song.mp3",
+                    prefer_synced=False,
+                    overwrite=False,
+                    dry_run=False,
+                    client=FakeLRCLib({}),
+                )
+            )
+            self.assertEqual(res["status"], "skipped")
+            self.assertEqual(ab.save_progress(prog_path), 1)
+            self.assertTrue(os.path.isfile(prog_path))
+
+            disc2 = json.loads(ab.discover_and_filter(tmp, recursive=True, progress_path=prog_path))
+            self.assertEqual(disc2["cached_count"], 1)
+            self.assertEqual(disc2["pending"], [])
+            self.assertTrue(ab.clear_progress(prog_path))
+            self.assertFalse(os.path.exists(prog_path))
+
+
 if __name__ == "__main__":
     unittest.main()

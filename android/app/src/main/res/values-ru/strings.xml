@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Messy Lyrics</string>
+    <string name="app_subtitle">v2.0.0 · LRCLIB · MP3 / FLAC / OGG / M4A</string>
+
+    <string name="quick_card_title">Быстро: один или несколько треков</string>
+    <string name="quick_card_desc">Работает без полного доступа к памяти. Выберите скачанные песни и сразу вшейте текст.</string>
+    <string name="btn_pick_tracks">Выбрать аудиофайл(ы)</string>
+
+    <string name="folder_card_title">Сканировать папку</string>
+    <string name="perm_banner_text">Для записи тегов напрямую в папках нужен доступ ко всем файлам.</string>
+    <string name="btn_grant_perm">Выдать доступ</string>
+    <string name="chip_music">Music</string>
+    <string name="chip_download">Download</string>
+    <string name="chip_pick_folder">Обзор…</string>
+    <string name="hint_folder_path">Путь к папке</string>
+    <string name="btn_scan_folder">Сканировать папку</string>
+    <string name="btn_stop">Стоп</string>
+    <string name="btn_clear_cache">Сбросить кеш</string>
+
+    <string name="options_card_title">Настройки</string>
+    <string name="opt_synced">Таймкоды LRC (караоке для AIMP)</string>
+    <string name="opt_recursive">Включая подпапки</string>
+    <string name="opt_include_m4a">Включать .m4a в сканирование папок</string>
+    <string name="opt_overwrite">Перезаписывать существующие тексты</string>
+    <string name="opt_dry_run">Пробный режим (без записи)</string>
+
+    <string name="log_card_title">Прогресс и журнал</string>
+    <string name="stats_template">Вшито: %1$d  ·  Пропущено: %2$d  ·  Не найдено: %3$d</string>
+    <string name="status_idle">Готово. Выберите треки или папку.</string>
+    <string name="status_scanning">Сканирование папки…</string>
+    <string name="status_processing">Обработка %1$d / %2$d…</string>
+    <string name="status_done">Готово за %1$.1f с!</string>
+    <string name="status_stopped">Остановлено пользователем.</string>
+    <string name="cache_cleared">Кеш прогресса очищен.</string>
+    <string name="err_invalid_folder">Папка не найдена: %1$s</string>
+    <string name="err_no_permission">Сначала выдайте доступ к файлам.</string>
+    <string name="aimp_tip">Совет для AIMP: нажмите «Обновить информацию из тегов», если у старого трека остался кеш (no lyrics).</string>
+</resources>
