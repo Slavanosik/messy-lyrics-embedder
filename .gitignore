@@ -17,3 +17,13 @@ lyrics_report.json
 *.ogg
 *.m4a
 *.wav
+
+# Android build artifacts & signing keys
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+*.keystore
+*.jks
+keystore.properties
+*.apk

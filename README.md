@@ -2,7 +2,20 @@
 
 [English](README.md) | [Русский](README.ru.md)
 
-Smart Python CLI tool that fetches plain or time-synced (LRC) lyrics from the free [LRCLIB](https://lrclib.net) API and embeds them directly into local **MP3, FLAC, OGG, and M4A** audio files — specifically built to survive **messy, real-world music folders**.
+Smart Python CLI & Android app that fetches plain or time-synced (LRC) lyrics from the free [LRCLIB](https://lrclib.net) API and embeds them directly into local **MP3, FLAC, OGG, and M4A** audio files — specifically built to survive **messy, real-world music folders**.
+
+## Android App (APK)
+
+Download the ready-to-install APK for Samsung / Android phones from **[GitHub Releases](https://github.com/Slavanosik/messy-lyrics-embedder/releases/latest)** (`messy-lyrics-embedder-v2.0.0.apk`, Android 8.0+, `arm64-v8a` & `armeabi-v7a`).
+
+- **Quick Single / Multi-Track Mode:** works **without** full storage permission — pick one or more downloaded tracks and embed lyrics in-place.
+- **Folder Scan Mode:** scan `/storage/emulated/0/Music` or `/storage/emulated/0/Download` with incremental caching (`lyrics_progress.json`), so after downloading 1 new song, old tracks are skipped in milliseconds.
+- **AIMP Karaoke:** enable **Synced LRC timestamps** to embed `[mm:ss.xx]` timestamps straight into `USLT` / `LYRICS`. In AIMP, tap **"Update info from tags"** if a previously played track still shows `(no lyrics)`.
+- **Build from source:**
+  ```bash
+  cd android
+  ./gradlew assembleRelease
+  ```
 
 ## Why another LRCLIB tagger?
 

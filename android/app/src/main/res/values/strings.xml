@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Messy Lyrics</string>
+    <string name="app_subtitle">v2.0.0 · LRCLIB · MP3 / FLAC / OGG / M4A</string>
+
+    <string name="quick_card_title">Quick: Single or Multiple Tracks</string>
+    <string name="quick_card_desc">Works without full storage permission. Pick downloaded songs and embed lyrics right away.</string>
+    <string name="btn_pick_tracks">Pick Audio File(s)</string>
+
+    <string name="folder_card_title">Folder Scan</string>
+    <string name="perm_banner_text">All-files access is required to scan and update tags directly inside folders.</string>
+    <string name="btn_grant_perm">Grant Access</string>
+    <string name="chip_music">Music</string>
+    <string name="chip_download">Download</string>
+    <string name="chip_pick_folder">Browse…</string>
+    <string name="hint_folder_path">Folder path</string>
+    <string name="btn_scan_folder">Scan Folder</string>
+    <string name="btn_stop">Stop</string>
+    <string name="btn_clear_cache">Reset Cache</string>
+
+    <string name="options_card_title">Options</string>
+    <string name="opt_synced">Synced LRC timestamps (AIMP karaoke)</string>
+    <string name="opt_recursive">Include subfolders</string>
+    <string name="opt_include_m4a">Include .m4a in folder scans</string>
+    <string name="opt_overwrite">Overwrite existing valid lyrics</string>
+    <string name="opt_dry_run">Dry run (search only, do not write)</string>
+
+    <string name="log_card_title">Progress &amp; Log</string>
+    <string name="stats_template">Embedded: %1$d  ·  Skipped: %2$d  ·  Not found: %3$d</string>
+    <string name="status_idle">Ready. Pick tracks or scan a folder.</string>
+    <string name="status_scanning">Scanning folder…</string>
+    <string name="status_processing">Processing %1$d / %2$d…</string>
+    <string name="status_done">Done in %1$.1fs!</string>
+    <string name="status_stopped">Stopped by user.</string>
+    <string name="cache_cleared">Progress cache cleared.</string>
+    <string name="err_invalid_folder">Folder does not exist: %1$s</string>
+    <string name="err_no_permission">Please grant storage permission first.</string>
+    <string name="aimp_tip">Tip: in AIMP, tap "Update info from tags" if a previously played track still shows (no lyrics).</string>
+</resources>

@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "messy-lyrics-embedder"
-version = "1.0.0"
+version = "2.0.0"
 description = "Smart CLI tool for fetching and embedding plain or synced LRC lyrics from LRCLIB into messy local music libraries."
 readme = "README.md"
 requires-python = ">=3.9"
