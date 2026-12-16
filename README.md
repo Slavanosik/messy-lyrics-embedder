@@ -6,7 +6,7 @@ Smart Python CLI & Android app that fetches plain or time-synced (LRC) lyrics fr
 
 ## Android App (APK)
 
-Download the ready-to-install APK for Samsung / Android phones from **[GitHub Releases](https://github.com/Slavanosik/messy-lyrics-embedder/releases/latest)** (`messy-lyrics-embedder-v2.0.0.apk`, Android 8.0+, `arm64-v8a` & `armeabi-v7a`).
+Download the ready-to-install APK for Samsung / Android phones from **[GitHub Releases](https://github.com/Slavanosik/messy-lyrics-embedder/releases/latest)** (`messy-lyrics-embedder-v2.0.1.apk`, Android 8.0+, `arm64-v8a` & `armeabi-v7a`).
 
 - **Quick Single / Multi-Track Mode:** works **without** full storage permission — pick one or more downloaded tracks and embed lyrics in-place.
 - **Folder Scan Mode:** scan `/storage/emulated/0/Music` or `/storage/emulated/0/Download` with incremental caching (`lyrics_progress.json`), so after downloading 1 new song, old tracks are skipped in milliseconds.

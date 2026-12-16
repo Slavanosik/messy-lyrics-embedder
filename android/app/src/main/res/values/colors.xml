@@ -10,7 +10,12 @@
     <color name="banner_warn_bg">#FFF3E0</color>
     <color name="banner_warn_stroke">#FFB74D</color>
     <color name="text_primary">#1C1B1F</color>
-    <color name="text_secondary">#5F5E62</color>
+    <color name="text_secondary">#49454F</color>
+    <color name="input_stroke">#79747E</color>
+    <color name="chip_bg">#EFEBE7</color>
+    <color name="chip_text">#1C1B1F</color>
+    <color name="btn_outline_stroke">#79747E</color>
+    <color name="btn_outline_text">#1C1B1F</color>
     <color name="log_bg">#16181D</color>
     <color name="log_text">#D7DCE2</color>
 </resources>

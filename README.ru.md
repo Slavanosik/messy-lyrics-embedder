@@ -6,7 +6,7 @@
 
 ## Приложение для Android / Samsung (APK)
 
-Скачайте готовый `.apk` для телефона со страницы **[GitHub Releases](https://github.com/Slavanosik/messy-lyrics-embedder/releases/latest)** (`messy-lyrics-embedder-v2.0.0.apk`, Android 8.0+, `arm64-v8a` и `armeabi-v7a`).
+Скачайте готовый `.apk` для телефона со страницы **[GitHub Releases](https://github.com/Slavanosik/messy-lyrics-embedder/releases/latest)** (`messy-lyrics-embedder-v2.0.1.apk`, Android 8.0+, `arm64-v8a` и `armeabi-v7a`).
 
 - **Быстрый режим (один или несколько треков):** работает **без** полного доступа к памяти — скачали песню на телефон, выбрали файл и сразу вшили текст.
 - **Сканирование папки:** проверка `Music` или `Download` с инкрементальным кешем (`lyrics_progress.json`) — при появлении новой песни старые треки пропускаются за доли секунды.

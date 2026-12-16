@@ -4,7 +4,8 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@color/surface_bg"
-    android:fillViewport="true">
+    android:fillViewport="true"
+    android:fitsSystemWindows="true">
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -154,21 +155,27 @@
                             style="@style/Widget.Material3.Chip.Assist"
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="@string/chip_music" />
+                            android:text="@string/chip_music"
+                            android:textColor="@color/chip_text"
+                            app:chipBackgroundColor="@color/chip_bg" />
 
                         <com.google.android.material.chip.Chip
                             android:id="@+id/chipDownload"
                             style="@style/Widget.Material3.Chip.Assist"
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="@string/chip_download" />
+                            android:text="@string/chip_download"
+                            android:textColor="@color/chip_text"
+                            app:chipBackgroundColor="@color/chip_bg" />
 
                         <com.google.android.material.chip.Chip
                             android:id="@+id/chipPickFolder"
                             style="@style/Widget.Material3.Chip.Assist"
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="@string/chip_pick_folder" />
+                            android:text="@string/chip_pick_folder"
+                            android:textColor="@color/chip_text"
+                            app:chipBackgroundColor="@color/chip_bg" />
                     </com.google.android.material.chip.ChipGroup>
                 </HorizontalScrollView>
 
@@ -177,7 +184,10 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="8dp"
-                    android:hint="@string/hint_folder_path">
+                    android:hint="@string/hint_folder_path"
+                    android:textColorHint="@color/text_secondary"
+                    app:boxStrokeColor="@color/input_stroke"
+                    app:hintTextColor="@color/text_secondary">
 
                     <com.google.android.material.textfield.TextInputEditText
                         android:id="@+id/etFolderPath"
@@ -185,7 +195,9 @@
                         android:layout_height="wrap_content"
                         android:inputType="textNoSuggestions"
                         android:singleLine="true"
-                        android:textSize="13sp" />
+                        android:textColor="@color/text_primary"
+                        android:textColorHint="@color/text_secondary"
+                        android:textSize="14sp" />
                 </com.google.android.material.textfield.TextInputLayout>
 
                 <LinearLayout
@@ -210,7 +222,9 @@
                         android:layout_marginStart="8dp"
                         android:enabled="false"
                         android:text="@string/btn_stop"
-                        app:cornerRadius="12dp" />
+                        android:textColor="@color/btn_outline_text"
+                        app:cornerRadius="12dp"
+                        app:strokeColor="@color/btn_outline_stroke" />
                 </LinearLayout>
 
                 <com.google.android.material.button.MaterialButton
@@ -253,32 +267,42 @@
                     android:id="@+id/swSynced"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="@string/opt_synced" />
+                    android:text="@string/opt_synced"
+                    android:textColor="@color/text_primary"
+                    android:textSize="14sp" />
 
                 <com.google.android.material.materialswitch.MaterialSwitch
                     android:id="@+id/swRecursive"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:checked="true"
-                    android:text="@string/opt_recursive" />
+                    android:text="@string/opt_recursive"
+                    android:textColor="@color/text_primary"
+                    android:textSize="14sp" />
 
                 <com.google.android.material.materialswitch.MaterialSwitch
                     android:id="@+id/swIncludeM4a"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="@string/opt_include_m4a" />
+                    android:text="@string/opt_include_m4a"
+                    android:textColor="@color/text_primary"
+                    android:textSize="14sp" />
 
                 <com.google.android.material.materialswitch.MaterialSwitch
                     android:id="@+id/swOverwrite"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="@string/opt_overwrite" />
+                    android:text="@string/opt_overwrite"
+                    android:textColor="@color/text_primary"
+                    android:textSize="14sp" />
 
                 <com.google.android.material.materialswitch.MaterialSwitch
                     android:id="@+id/swDryRun"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="@string/opt_dry_run" />
+                    android:text="@string/opt_dry_run"
+                    android:textColor="@color/text_primary"
+                    android:textSize="14sp" />
             </LinearLayout>
         </com.google.android.material.card.MaterialCardView>
 

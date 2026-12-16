@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Messy Lyrics</string>
-    <string name="app_subtitle">v2.0.0 · LRCLIB · MP3 / FLAC / OGG / M4A</string>
+    <string name="app_subtitle">v2.0.1 · LRCLIB · MP3 / FLAC / OGG / M4A</string>
 
     <string name="quick_card_title">Quick: Single or Multiple Tracks</string>
     <string name="quick_card_desc">Works without full storage permission. Pick downloaded songs and embed lyrics right away.</string>

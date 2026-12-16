@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_primary">#FF8F00</color>
+    <color name="brand_on_primary">#1C1200</color>
+    <color name="brand_primary_container">#4E2600</color>
+    <color name="brand_on_primary_container">#FFE0B2</color>
+    <color name="brand_secondary">#D7CCC8</color>
+    <color name="surface_bg">#121318</color>
+    <color name="card_bg">#1E2028</color>
+    <color name="banner_warn_bg">#2D2212</color>
+    <color name="banner_warn_stroke">#FFB74D</color>
+    <color name="text_primary">#F3F4F6</color>
+    <color name="text_secondary">#B4B8C4</color>
+    <color name="input_stroke">#6E7382</color>
+    <color name="chip_bg">#2B2E3A</color>
+    <color name="chip_text">#F3F4F6</color>
+    <color name="btn_outline_stroke">#6E7382</color>
+    <color name="btn_outline_text">#F3F4F6</color>
+    <color name="log_bg">#0D0F14</color>
+    <color name="log_text">#E2E8F0</color>
+</resources>
