@@ -171,7 +171,7 @@ class TestAndroidBridge(unittest.TestCase):
         root_py = os.path.join(repo_root, "embed_lyrics.py")
         android_py = os.path.join(repo_root, "android", "app", "src", "main", "python", "embed_lyrics.py")
         if os.path.exists(android_py):
-            with open(root_py, "rb") as f1, open(android_py, "rb") as f2:
+            with open(root_py, "r", encoding="utf-8") as f1, open(android_py, "r", encoding="utf-8") as f2:
                 self.assertEqual(f1.read(), f2.read())
 
     def test_discover_process_and_progress_cache(self):
